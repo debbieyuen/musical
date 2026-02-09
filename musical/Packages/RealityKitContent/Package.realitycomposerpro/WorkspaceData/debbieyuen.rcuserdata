@@ -1,0 +1,42 @@
+{
+  "advancedEditorSelectedIdentifier" : "ProjectBrowser",
+  "openSceneRelativePaths" : [
+    "Scene.usda",
+    "Drums.usda"
+  ],
+  "recentIdentifiers" : {
+    "EE7B981A-CB25-4B19-BCA3-4DD55CA0689E" : [
+
+    ]
+  },
+  "sceneCameraHistory" : {
+    "EE7B981A-CB25-4B19-BCA3-4DD55CA0689E" : [
+      {
+        "date" : 792317184.694424,
+        "title" : "Untitled",
+        "transform" : [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0.7071069,
+          -0.70710677,
+          0,
+          0,
+          0.70710677,
+          0.7071069,
+          0,
+          0.024718255,
+          1.8462679,
+          1.8113127,
+          1
+        ]
+      }
+    ]
+  },
+  "sceneViewportBackgroundColors" : {
+
+  },
+  "selectedSceneRelativePath" : "Drums.usda"
+}
